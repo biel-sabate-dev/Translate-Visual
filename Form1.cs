@@ -5,7 +5,11 @@ namespace Translate
 {
     public partial class Form1 : Form
     {
-        ResourceManager recursIdiomes = new ResourceManager("Translate.Form1", typeof(Program).Assembly);
+
+		//RAMA DE TRADUCCIONS:
+        //Exercici per traduir text amb ResxManager.
+
+		ResourceManager recursIdiomes = new ResourceManager("Translate.Form1", typeof(Program).Assembly);
 
         public Form1()
         {
