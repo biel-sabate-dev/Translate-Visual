@@ -168,4 +168,25 @@
   <data name="$this.Text" xml:space="preserve">
     <value>Form1</value>
   </data>
+  <data name="catalaToolStripMenuItem.Text" xml:space="preserve">
+    <value>Katarana</value>
+  </data>
+  <data name="castellaToolStripMenuItem.Text" xml:space="preserve">
+    <value>Paniora</value>
+  </data>
+  <data name="yorubaToolStripMenuItem.Text" xml:space="preserve">
+    <value>Yoruba</value>
+  </data>
+  <data name="rumaniToolStripMenuItem.Text" xml:space="preserve">
+    <value>Romanian</value>
+  </data>
+  <data name="grecToolStripMenuItem.Text" xml:space="preserve">
+    <value>Kariki</value>
+  </data>
+  <data name="maoriToolStripMenuItem.Text" xml:space="preserve">
+    <value>Maori</value>
+  </data>
+  <data name="idiomesToolStripMenuItem.Text" xml:space="preserve">
+    <value>reo</value>
+  </data>
 </root>

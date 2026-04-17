@@ -168,4 +168,25 @@
   <data name="label8.Text" xml:space="preserve">
     <value>dimensiune</value>
   </data>
+  <data name="catalaToolStripMenuItem.Text" xml:space="preserve">
+    <value>catalan</value>
+  </data>
+  <data name="castellaToolStripMenuItem.Text" xml:space="preserve">
+    <value>spaniolă</value>
+  </data>
+  <data name="yorubaToolStripMenuItem.Text" xml:space="preserve">
+    <value>Yoruba</value>
+  </data>
+  <data name="rumaniToolStripMenuItem.Text" xml:space="preserve">
+    <value>română</value>
+  </data>
+  <data name="grecToolStripMenuItem.Text" xml:space="preserve">
+    <value>greacă</value>
+  </data>
+  <data name="maoriToolStripMenuItem.Text" xml:space="preserve">
+    <value>maori</value>
+  </data>
+  <data name="idiomesToolStripMenuItem.Text" xml:space="preserve">
+    <value>limbi</value>
+  </data>
 </root>

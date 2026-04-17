@@ -168,4 +168,25 @@
   <data name="button3.Text" xml:space="preserve">
     <value>MODIFICAR</value>
   </data>
+  <data name="catalaToolStripMenuItem.Text" xml:space="preserve">
+    <value>Catalan</value>
+  </data>
+  <data name="castellaToolStripMenuItem.Text" xml:space="preserve">
+    <value>Castellano</value>
+  </data>
+  <data name="yorubaToolStripMenuItem.Text" xml:space="preserve">
+    <value>Yoruba</value>
+  </data>
+  <data name="rumaniToolStripMenuItem.Text" xml:space="preserve">
+    <value>Rumano</value>
+  </data>
+  <data name="grecToolStripMenuItem.Text" xml:space="preserve">
+    <value>Griego</value>
+  </data>
+  <data name="maoriToolStripMenuItem.Text" xml:space="preserve">
+    <value>Maori</value>
+  </data>
+  <data name="idiomesToolStripMenuItem.Text" xml:space="preserve">
+    <value>Idiomas</value>
+  </data>
 </root>

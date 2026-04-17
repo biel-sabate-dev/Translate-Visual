@@ -168,4 +168,25 @@
   <data name="button4.Text" xml:space="preserve">
     <value>ΕΚΣΥΓΧΡΟΝΙΖΩ</value>
   </data>
+  <data name="catalaToolStripMenuItem.Text" xml:space="preserve">
+    <value>καταλανικά</value>
+  </data>
+  <data name="castellaToolStripMenuItem.Text" xml:space="preserve">
+    <value>ισπανικά</value>
+  </data>
+  <data name="yorubaToolStripMenuItem.Text" xml:space="preserve">
+    <value>Γιορούμπα</value>
+  </data>
+  <data name="rumaniToolStripMenuItem.Text" xml:space="preserve">
+    <value>ρουμανικός</value>
+  </data>
+  <data name="grecToolStripMenuItem.Text" xml:space="preserve">
+    <value>ελληνικά</value>
+  </data>
+  <data name="maoriToolStripMenuItem.Text" xml:space="preserve">
+    <value>Μαορί</value>
+  </data>
+  <data name="idiomesToolStripMenuItem.Text" xml:space="preserve">
+    <value>γλώσσες</value>
+  </data>
 </root>

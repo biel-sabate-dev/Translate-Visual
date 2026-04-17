@@ -462,8 +462,17 @@
   <data name="button6.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Fill</value>
   </data>
+  <metadata name="helpProvider1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>132, 17</value>
+  </metadata>
+  <data name="button6.HelpString" xml:space="preserve">
+    <value>Al premer aquest boto el registre obtindra els valors per defecte.</value>
+  </data>
   <data name="button6.Location" type="System.Drawing.Point, System.Drawing">
     <value>400, 211</value>
+  </data>
+  <data name="button6.ShowHelp" type="System.Boolean, mscorlib">
+    <value>True</value>
   </data>
   <data name="button6.Size" type="System.Drawing.Size, System.Drawing">
     <value>391, 100</value>
@@ -473,6 +482,12 @@
   </data>
   <data name="button6.Text" xml:space="preserve">
     <value>DEFECTE</value>
+  </data>
+  <metadata name="toolTip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>259, 17</value>
+  </metadata>
+  <data name="button6.ToolTip" xml:space="preserve">
+    <value>Al premer aquest boto el registre obtindra els valors per defecte.</value>
   </data>
   <data name="&gt;&gt;button6.Name" xml:space="preserve">
     <value>button6</value>
@@ -489,8 +504,14 @@
   <data name="button5.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Fill</value>
   </data>
+  <data name="button5.HelpString" xml:space="preserve">
+    <value>Al premer aquest boto seras traslladat a la pagina de formulari per 	introduir totes les dades i sobreescriure el registre.</value>
+  </data>
   <data name="button5.Location" type="System.Drawing.Point, System.Drawing">
     <value>3, 211</value>
+  </data>
+  <data name="button5.ShowHelp" type="System.Boolean, mscorlib">
+    <value>True</value>
   </data>
   <data name="button5.Size" type="System.Drawing.Size, System.Drawing">
     <value>391, 100</value>
@@ -500,6 +521,9 @@
   </data>
   <data name="button5.Text" xml:space="preserve">
     <value>REINICIAR</value>
+  </data>
+  <data name="button5.ToolTip" xml:space="preserve">
+    <value>Al premer aquest boto seras traslladat a la pagina de formulari per introduir totes les dades i sobreescriure el registre.</value>
   </data>
   <data name="&gt;&gt;button5.Name" xml:space="preserve">
     <value>button5</value>
@@ -543,8 +567,14 @@
   <data name="button3.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Fill</value>
   </data>
+  <data name="button3.HelpString" xml:space="preserve">
+    <value>Al premer aquest boto seras traslladat a la pagina de formulari per 	poder editar les dades introduides.</value>
+  </data>
   <data name="button3.Location" type="System.Drawing.Point, System.Drawing">
     <value>3, 107</value>
+  </data>
+  <data name="button3.ShowHelp" type="System.Boolean, mscorlib">
+    <value>True</value>
   </data>
   <data name="button3.Size" type="System.Drawing.Size, System.Drawing">
     <value>391, 98</value>
@@ -554,6 +584,9 @@
   </data>
   <data name="button3.Text" xml:space="preserve">
     <value>MODIFICAR</value>
+  </data>
+  <data name="button3.ToolTip" xml:space="preserve">
+    <value>Al premer aquest boto seras traslladat a la pagina de formulari per poder editar les dades introduides.</value>
   </data>
   <data name="&gt;&gt;button3.Name" xml:space="preserve">
     <value>button3</value>
@@ -570,8 +603,14 @@
   <data name="button2.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Fill</value>
   </data>
+  <data name="button2.HelpString" xml:space="preserve">
+    <value>Al premer aquest boto el registre s'esborrara automaticament.</value>
+  </data>
   <data name="button2.Location" type="System.Drawing.Point, System.Drawing">
     <value>400, 3</value>
+  </data>
+  <data name="button2.ShowHelp" type="System.Boolean, mscorlib">
+    <value>True</value>
   </data>
   <data name="button2.Size" type="System.Drawing.Size, System.Drawing">
     <value>391, 98</value>
@@ -581,6 +620,9 @@
   </data>
   <data name="button2.Text" xml:space="preserve">
     <value>ESBORRAR</value>
+  </data>
+  <data name="button2.ToolTip" xml:space="preserve">
+    <value>Al premer aquest boto el registre s'esborrara automaticament.</value>
   </data>
   <data name="&gt;&gt;button2.Name" xml:space="preserve">
     <value>button2</value>
@@ -597,8 +639,14 @@
   <data name="button1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Fill</value>
   </data>
+  <data name="button1.HelpString" xml:space="preserve">
+    <value>Al premer aquest boto seras traslladat a la pagina de formulari per 	poder crear el registre.</value>
+  </data>
   <data name="button1.Location" type="System.Drawing.Point, System.Drawing">
     <value>3, 3</value>
+  </data>
+  <data name="button1.ShowHelp" type="System.Boolean, mscorlib">
+    <value>True</value>
   </data>
   <data name="button1.Size" type="System.Drawing.Size, System.Drawing">
     <value>391, 98</value>
@@ -608,6 +656,9 @@
   </data>
   <data name="button1.Text" xml:space="preserve">
     <value>CREAR</value>
+  </data>
+  <data name="button1.ToolTip" xml:space="preserve">
+    <value>Al premer aquest boto seras traslladat a la pagina de formulari per poder crear el registre.</value>
   </data>
   <data name="&gt;&gt;button1.Name" xml:space="preserve">
     <value>button1</value>
@@ -685,37 +736,37 @@
     <value>17, 17</value>
   </metadata>
   <data name="catalaToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>180, 22</value>
+    <value>115, 22</value>
   </data>
   <data name="catalaToolStripMenuItem.Text" xml:space="preserve">
     <value>Català</value>
   </data>
   <data name="castellaToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>180, 22</value>
+    <value>115, 22</value>
   </data>
   <data name="castellaToolStripMenuItem.Text" xml:space="preserve">
     <value>Castellà</value>
   </data>
   <data name="yorubaToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>180, 22</value>
+    <value>115, 22</value>
   </data>
   <data name="yorubaToolStripMenuItem.Text" xml:space="preserve">
     <value>Yoruba</value>
   </data>
   <data name="rumaniToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>180, 22</value>
+    <value>115, 22</value>
   </data>
   <data name="rumaniToolStripMenuItem.Text" xml:space="preserve">
     <value>Rumaní</value>
   </data>
   <data name="grecToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>180, 22</value>
+    <value>115, 22</value>
   </data>
   <data name="grecToolStripMenuItem.Text" xml:space="preserve">
     <value>Grec</value>
   </data>
   <data name="maoriToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>180, 22</value>
+    <value>115, 22</value>
   </data>
   <data name="maoriToolStripMenuItem.Text" xml:space="preserve">
     <value>Maori</value>
@@ -725,6 +776,54 @@
   </data>
   <data name="idiomesToolStripMenuItem.Text" xml:space="preserve">
     <value>Idiomes</value>
+  </data>
+  <data name="crearToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>245, 22</value>
+  </data>
+  <data name="crearToolStripMenuItem.Text" xml:space="preserve">
+    <value>Crear</value>
+  </data>
+  <data name="modificarToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>245, 22</value>
+  </data>
+  <data name="modificarToolStripMenuItem.Text" xml:space="preserve">
+    <value>Modificar</value>
+  </data>
+  <data name="reiniciarToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>245, 22</value>
+  </data>
+  <data name="reiniciarToolStripMenuItem.Text" xml:space="preserve">
+    <value>Reiniciar</value>
+  </data>
+  <data name="esborrarToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>245, 22</value>
+  </data>
+  <data name="esborrarToolStripMenuItem.Text" xml:space="preserve">
+    <value>Esborrar</value>
+  </data>
+  <data name="defecteToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>245, 22</value>
+  </data>
+  <data name="defecteToolStripMenuItem.Text" xml:space="preserve">
+    <value>Defecte</value>
+  </data>
+  <data name="ajudaGeneralToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>245, 22</value>
+  </data>
+  <data name="ajudaGeneralToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ajuda General</value>
+  </data>
+  <data name="fAQFrequentAskedQuestionsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>245, 22</value>
+  </data>
+  <data name="fAQFrequentAskedQuestionsToolStripMenuItem.Text" xml:space="preserve">
+    <value>FAQ (Frequent Asked Questions)</value>
+  </data>
+  <data name="ajudaToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 20</value>
+  </data>
+  <data name="ajudaToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ajuda</value>
   </data>
   <data name="menuStrip1.Location" type="System.Drawing.Point, System.Drawing">
     <value>0, 0</value>
@@ -750,6 +849,21 @@
   <data name="&gt;&gt;menuStrip1.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
+  <metadata name="helpProvider2.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>357, 17</value>
+  </metadata>
+  <metadata name="helpProvider3.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>484, 17</value>
+  </metadata>
+  <metadata name="helpProvider4.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>611, 17</value>
+  </metadata>
+  <metadata name="helpProvider5.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>738, 17</value>
+  </metadata>
+  <metadata name="helpProvider6.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>865, 17</value>
+  </metadata>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
@@ -803,6 +917,96 @@
   </data>
   <data name="&gt;&gt;maoriToolStripMenuItem.Type" xml:space="preserve">
     <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ajudaToolStripMenuItem.Name" xml:space="preserve">
+    <value>ajudaToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;ajudaToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;crearToolStripMenuItem.Name" xml:space="preserve">
+    <value>crearToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;crearToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;modificarToolStripMenuItem.Name" xml:space="preserve">
+    <value>modificarToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;modificarToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;reiniciarToolStripMenuItem.Name" xml:space="preserve">
+    <value>reiniciarToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;reiniciarToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;esborrarToolStripMenuItem.Name" xml:space="preserve">
+    <value>esborrarToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;esborrarToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;defecteToolStripMenuItem.Name" xml:space="preserve">
+    <value>defecteToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;defecteToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ajudaGeneralToolStripMenuItem.Name" xml:space="preserve">
+    <value>ajudaGeneralToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;ajudaGeneralToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;fAQFrequentAskedQuestionsToolStripMenuItem.Name" xml:space="preserve">
+    <value>fAQFrequentAskedQuestionsToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;fAQFrequentAskedQuestionsToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;helpProvider1.Name" xml:space="preserve">
+    <value>helpProvider1</value>
+  </data>
+  <data name="&gt;&gt;helpProvider1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.HelpProvider, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolTip1.Name" xml:space="preserve">
+    <value>toolTip1</value>
+  </data>
+  <data name="&gt;&gt;toolTip1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolTip, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;helpProvider2.Name" xml:space="preserve">
+    <value>helpProvider2</value>
+  </data>
+  <data name="&gt;&gt;helpProvider2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.HelpProvider, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;helpProvider3.Name" xml:space="preserve">
+    <value>helpProvider3</value>
+  </data>
+  <data name="&gt;&gt;helpProvider3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.HelpProvider, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;helpProvider4.Name" xml:space="preserve">
+    <value>helpProvider4</value>
+  </data>
+  <data name="&gt;&gt;helpProvider4.Type" xml:space="preserve">
+    <value>System.Windows.Forms.HelpProvider, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;helpProvider5.Name" xml:space="preserve">
+    <value>helpProvider5</value>
+  </data>
+  <data name="&gt;&gt;helpProvider5.Type" xml:space="preserve">
+    <value>System.Windows.Forms.HelpProvider, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;helpProvider6.Name" xml:space="preserve">
+    <value>helpProvider6</value>
+  </data>
+  <data name="&gt;&gt;helpProvider6.Type" xml:space="preserve">
+    <value>System.Windows.Forms.HelpProvider, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>Form1</value>
