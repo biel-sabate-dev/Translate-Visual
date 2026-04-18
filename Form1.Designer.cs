@@ -33,7 +33,6 @@
             tableLayoutPanel1 = new TableLayoutPanel();
             tableLayoutPanel2 = new TableLayoutPanel();
             label10 = new Label();
-            label9 = new Label();
             label8 = new Label();
             label7 = new Label();
             label6 = new Label();
@@ -42,6 +41,7 @@
             label3 = new Label();
             label2 = new Label();
             label1 = new Label();
+            label9 = new Label();
             tableLayoutPanel3 = new TableLayoutPanel();
             button6 = new Button();
             button5 = new Button();
@@ -72,10 +72,12 @@
             helpProvider4 = new HelpProvider();
             helpProvider5 = new HelpProvider();
             helpProvider6 = new HelpProvider();
+            tableLayoutPanel4 = new TableLayoutPanel();
             tableLayoutPanel1.SuspendLayout();
             tableLayoutPanel2.SuspendLayout();
             tableLayoutPanel3.SuspendLayout();
             menuStrip1.SuspendLayout();
+            tableLayoutPanel4.SuspendLayout();
             SuspendLayout();
             // 
             // tableLayoutPanel1
@@ -89,7 +91,6 @@
             // 
             resources.ApplyResources(tableLayoutPanel2, "tableLayoutPanel2");
             tableLayoutPanel2.Controls.Add(label10, 4, 1);
-            tableLayoutPanel2.Controls.Add(label9, 3, 1);
             tableLayoutPanel2.Controls.Add(label8, 2, 1);
             tableLayoutPanel2.Controls.Add(label7, 1, 1);
             tableLayoutPanel2.Controls.Add(label6, 0, 1);
@@ -98,17 +99,13 @@
             tableLayoutPanel2.Controls.Add(label3, 2, 0);
             tableLayoutPanel2.Controls.Add(label2, 1, 0);
             tableLayoutPanel2.Controls.Add(label1, 0, 0);
+            tableLayoutPanel2.Controls.Add(label9, 3, 1);
             tableLayoutPanel2.Name = "tableLayoutPanel2";
             // 
             // label10
             // 
             resources.ApplyResources(label10, "label10");
             label10.Name = "label10";
-            // 
-            // label9
-            // 
-            resources.ApplyResources(label9, "label9");
-            label9.Name = "label9";
             // 
             // label8
             // 
@@ -150,6 +147,11 @@
             resources.ApplyResources(label1, "label1");
             label1.Name = "label1";
             // 
+            // label9
+            // 
+            resources.ApplyResources(label9, "label9");
+            label9.Name = "label9";
+            // 
             // tableLayoutPanel3
             // 
             resources.ApplyResources(tableLayoutPanel3, "tableLayoutPanel3");
@@ -169,6 +171,7 @@
             helpProvider1.SetShowHelp(button6, (bool)resources.GetObject("button6.ShowHelp"));
             toolTip1.SetToolTip(button6, resources.GetString("button6.ToolTip"));
             button6.UseVisualStyleBackColor = true;
+            button6.Click += button6_Click;
             // 
             // button5
             // 
@@ -178,6 +181,7 @@
             helpProvider1.SetShowHelp(button5, (bool)resources.GetObject("button5.ShowHelp"));
             toolTip1.SetToolTip(button5, resources.GetString("button5.ToolTip"));
             button5.UseVisualStyleBackColor = true;
+            button5.Click += button5_Click;
             // 
             // button4
             // 
@@ -193,6 +197,7 @@
             helpProvider1.SetShowHelp(button3, (bool)resources.GetObject("button3.ShowHelp"));
             toolTip1.SetToolTip(button3, resources.GetString("button3.ToolTip"));
             button3.UseVisualStyleBackColor = true;
+            button3.Click += button3_Click;
             // 
             // button2
             // 
@@ -202,6 +207,7 @@
             helpProvider1.SetShowHelp(button2, (bool)resources.GetObject("button2.ShowHelp"));
             toolTip1.SetToolTip(button2, resources.GetString("button2.ToolTip"));
             button2.UseVisualStyleBackColor = true;
+            button2.Click += button2_Click;
             // 
             // button1
             // 
@@ -211,6 +217,7 @@
             helpProvider1.SetShowHelp(button1, (bool)resources.GetObject("button1.ShowHelp"));
             toolTip1.SetToolTip(button1, resources.GetString("button1.ToolTip"));
             button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click;
             // 
             // menuStrip1
             // 
@@ -308,11 +315,17 @@
             resources.ApplyResources(fAQFrequentAskedQuestionsToolStripMenuItem, "fAQFrequentAskedQuestionsToolStripMenuItem");
             fAQFrequentAskedQuestionsToolStripMenuItem.Click += fAQFrequentAskedQuestionsToolStripMenuItem_Click;
             // 
+            // tableLayoutPanel4
+            // 
+            resources.ApplyResources(tableLayoutPanel4, "tableLayoutPanel4");
+            tableLayoutPanel4.Controls.Add(tableLayoutPanel1, 0, 0);
+            tableLayoutPanel4.Name = "tableLayoutPanel4";
+            // 
             // Form1
             // 
             resources.ApplyResources(this, "$this");
             AutoScaleMode = AutoScaleMode.Font;
-            Controls.Add(tableLayoutPanel1);
+            Controls.Add(tableLayoutPanel4);
             Controls.Add(menuStrip1);
             HelpButton = true;
             MainMenuStrip = menuStrip1;
@@ -326,6 +339,7 @@
             tableLayoutPanel3.ResumeLayout(false);
             menuStrip1.ResumeLayout(false);
             menuStrip1.PerformLayout();
+            tableLayoutPanel4.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();
         }
@@ -374,5 +388,6 @@
         private HelpProvider helpProvider5;
         private HelpProvider helpProvider6;
         private ToolStripMenuItem fAQFrequentAskedQuestionsToolStripMenuItem;
+        private TableLayoutPanel tableLayoutPanel4;
     }
 }
